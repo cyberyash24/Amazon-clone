@@ -1,0 +1,476 @@
+*{
+ margin:0;
+}
+.navbar{
+    background-color : black;
+    padding-left: 5px;
+    padding-right:10px;
+    display:flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.logo{
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.icon{
+    height:40px;
+    width:160px;
+}
+.srch{
+    margin-left:100px;
+    display: flex;
+    flex-direction: row;
+    flex:1;
+}
+.srch input{
+    height:40px;
+    flex:1;
+    
+    font-family: Arial;
+    font-size:16px;
+    padding-left:20px;
+    border:none;
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+    max-width: 900px;
+    min-width: 100px;
+
+
+}
+.srch input:focus{
+    outline:none;
+}
+ion-icon{
+    color:white;
+    font-size:20px
+}
+.srch .btn {
+    background-color: orange;
+    border: none;
+    width: 45px;        /* square shape */
+    height: 42px;
+    display: flex;      /* centers the icon */
+    align-items: center;
+    justify-content: center;
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    cursor: pointer;
+}
+.cart{
+    margin-left:200px;
+
+
+}
+.cart .cart-text  .one{
+    font-family: Arial;
+    font-size:13px;
+    color:white;
+    margin:0;
+    padding:0;
+    
+}
+.cart .cart-text .two{
+    font-family: Arial;
+    font-weight: bold;
+    font-size:14px;
+    color:white;
+}
+.cart {
+    display: flex;          /* row layout */
+    align-items: center;    /* vertical alignment */
+    gap: 10px;              /* space between text and icon */
+    
+}
+
+.cart-text {
+    display: flex;
+    flex-direction: column; /* stack text vertically */
+    
+}
+
+
+
+ .btn-2 ion-icon{
+    color:white;
+    font-size:40px;
+
+}
+ .btn-2{
+    background-color: black;
+    border: none;
+    cursor: pointer;
+    
+}
+.content{
+    display:flex;
+    flex-direction:row;
+    height:100vh;
+}
+
+*{
+ margin:0;
+}
+.navbar{
+    background-color : black;
+    padding-left: 5px;
+    padding-right:10px;
+    display:flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.logo{
+    margin-top: 15px;
+    margin-left: 20px;
+}
+.icon{
+    height:40px;
+    width:160px;
+}
+.srch{
+    margin-left:100px;
+    display: flex;
+    flex-direction: row;
+    flex:1;
+}
+.srch input{
+    height:40px;
+    flex:1;
+    
+    font-family: Arial;
+    font-size:16px;
+    padding-left:20px;
+    border:none;
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+    max-width: 900px;
+    min-width: 100px;
+
+
+}
+.srch input:focus{
+    outline:none;
+}
+.main .navbar .srch ion-icon{
+    color:white;
+    font-size:20px
+}
+.srch .btn {
+    background-color: orange;
+    border: none;
+    width: 45px;        /* square shape */
+    height: 42px;
+    display: flex;      /* centers the icon */
+    align-items: center;
+    justify-content: center;
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    cursor: pointer;
+}
+.cart{
+    margin-left:200px;
+
+
+}
+.cart .cart-text  .one{
+    font-family: Arial;
+    font-size:13px;
+    color:white;
+    margin:0;
+    padding:0;
+    
+}
+.cart .cart-text .two{
+    font-family: Arial;
+    font-weight: bold;
+    font-size:14px;
+    color:white;
+}
+.cart {
+    display: flex;          /* row layout */
+    align-items: center;    /* vertical alignment */
+    gap: 10px;              /* space between text and icon */
+    
+}
+
+.cart-text {
+    display: flex;
+    flex-direction: column; /* stack text vertically */
+    
+}
+
+
+
+ .btn-2 ion-icon{
+    color:white;
+    font-size:40px;
+
+}
+ .btn-2{
+    background-color: black;
+    border: none;
+    cursor: pointer;
+    
+}
+.content{
+    display:flex;
+    flex-direction:row;
+    height:100vh;
+}
+.content .boxOne{
+    
+    min-height:500px;
+    max-height:900px;
+    min-width: 100px;
+    max-width:420px;
+
+    display: flex;
+    flex:1;
+    flex-direction: column;
+    align-items: center;
+    gap:6px;
+}
+.content .boxTwo{
+    display:flex;
+    align-items: center;
+    gap:6px;
+    flex-direction:column;
+    flex:1;
+    min-width:100px;
+    max-width:420px;
+    background-color: white;
+    min-height:500px;
+    max-height:900px
+}
+.content .boxThree{
+    display:flex;
+    flex:1;
+    gap:6px;
+    max-width: 420px;
+    min-width:100px;
+    background-color:white;
+    min-height:500px;
+    max-height:900px;
+    flex-direction: column ;
+    align-items: center;
+
+}
+.content .boxFour{
+    display:flex;
+    gap:6px;
+    flex:1;
+    flex-direction: column ;
+    align-items: center;
+
+    max-width:420px;
+    min-width:100px;
+    background-color: white;
+    min-height:500px;
+    max-height:900px;
+}
+ .content .boxOne img{
+    display: flex;
+    flex:1;
+    height:relative;
+    max-height:250px;
+    width: 100%;
+    background-color: white;
+    object-fit:contain;
+}
+.content .boxOne .rate{
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    padding-top:6px;
+}
+.content .boxOne .rate ion-icon{ 
+    font-size:14px;
+    color:gold;
+    
+}
+.content .boxOne .rate span{
+    color:cyan;
+    font-size:14px;
+}
+.content .boxOne .spanTwo{
+    color:black;
+    font-size:14px;
+    font-weight: bold;
+    padding-top: 6px;
+    padding-right: 10px;
+}
+.content .boxOne input{
+    width:100px;
+    
+    height:10px;
+    text-align: center;
+    font-family: Arial;
+    padding: 5px;
+    
+    border:0.2;
+
+}
+.content .boxOne input:focus{
+    outline: none;
+}
+ .btnOne{
+    
+
+    height:30px;
+    width:80%;
+    background-color: gold;
+    font-size: 12px;
+    font-family: Arial;
+    padding:4px;
+    border:none;
+    border-radius:20px;
+    margin-top:20px;
+}
+.content .boxTwo img{
+    display: flex;
+    flex:1;
+    object-fit: contain;
+    min-width: none;
+    max-height:250px;
+    width: 100%;
+    
+}
+.content .boxTwo span{
+    font-size:14px;
+    font-family:Arial;
+    letter-spacing: 1px;
+}
+.content .boxTwo .rate2{
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    padding-top:6px;
+}
+.content .boxTwo .rate2 ion-icon{
+    color:gold;
+    font-size:14px;
+}
+.content .boxTwo .rate2 span{
+color:cyan;
+font-size: 14px;
+padding-left:10px;
+}
+.content .boxTwo .spanTwo{
+    color:black;
+    font-size:14px;
+    font-weight: bold;
+    padding-top: 6px;
+    padding-right: 10px;
+}
+.content .boxTwo input{
+    width:100px;
+    
+    height:10px;
+    text-align: center;
+    font-family: Arial;
+    padding: 5px;
+    
+    border:0.2;
+}
+.content .boxThree img{
+    display: flex;
+    flex:1;
+    height:200px;
+    background-color:white;
+    object-fit:contain;
+     max-height:250px;
+    width: 100%;
+    
+}
+.content .boxThree span{
+    font-size:14px;
+    font-family:Arial;
+    letter-spacing: 1px;
+}
+.content .boxThree .rate2{
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    padding-top:6px;
+
+}
+.content .boxThree .rate2 ion-icon{ 
+    font-size:14px;
+    color:gold;
+    
+}
+.content .boxThree .rate2 span{
+    color:cyan;
+    padding-left:10px;
+    font-size:14px;
+}
+.content .boxThree .spanTwo{
+    color:black;
+    font-size:14px;
+    font-weight: bold;
+    padding-top: 6px;
+    padding-right: 10px;
+}
+.content .boxThree input{
+    width:100px;
+    
+    height:10px;
+    text-align: center;
+    font-family: Arial;
+    padding: 5px;
+    
+    border:0.2;
+}
+.content .boxFour img{
+    display: flex;
+    flex:1;
+    height:relative;
+    max-height:250px;
+    width: 100%;
+    background-color:white;
+    object-fit:contain;
+
+}
+.content .boxFour span{
+    font-size:14px;
+    font-family:Arial;
+    letter-spacing: 1px;
+}
+.content .boxFour .rate2{
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    padding-top:6px;
+
+}
+.content .boxFour .rate2 ion-icon{ 
+    font-size:14px;
+    color:gold;
+    
+}
+.content .boxFour .rate2 span{
+    color:cyan;
+    padding-left:10px;
+    font-size:14px;
+}
+.content .boxFour .spanTwo{
+    color:black;
+    font-size:14px;
+    font-weight: bold;
+    padding-top: 6px;
+    padding-right: 10px;
+}
+.content .boxFour input{
+    width:100px;
+    
+    height:10px;
+    text-align: center;
+    font-family: Arial;
+    padding: 5px;
+    
+    border:0.2;
+}
