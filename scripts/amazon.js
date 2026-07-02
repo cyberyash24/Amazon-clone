@@ -50,6 +50,70 @@ const data = [{
     },
     priceCents:1899
 
+},{
+    image:"img5.webp",
+    name:"Gray Sweatshirt",
+    rating:{
+        stars:4.5,
+        review:300,
+    },
+    priceCents:1899,
+},{
+    image:"img6.webp",
+    name:"Set of plates for dining",
+    rating:{
+     stars:4,
+     review:1100,
+    },
+    priceCents: 6500},
+{image:"img7.webp",
+name:"1 TB Portable Hard Drive",
+rating:{
+    stars:4,
+    review: 5000,
+},
+priceCents: 6000000
+},
+{
+    image:"img8.webp",
+    name:"Sandisk 128 GB pen drive",
+    rating:{
+        stars:5,
+        review:2000
+    },
+    priceCents: 5000
+},{
+    image:"img9.webp",
+    name:"Hair Dryer",
+    rating:{
+        stars:3.5,
+        review:800
+    },
+    priceCents: 3000,
+},{
+    image:"img10.webp",
+    name:"Wireless Mouse",
+    rating:{
+        stars:4,
+        review:1300
+    },
+    priceCents: 3500
+},{
+    image:"img11.webp",
+    name:"Gaming Keyboard",
+    rating:{
+        stars:4.5,
+        review:600
+    },
+    priceCents: 5000
+},{
+    image:"img12.webp",
+    name:"Computer Monitor",
+    rating:{
+        stars:4.5,
+        review:800
+    },
+    priceCents: 15000
 }]
 let dataHTML = '';
 
