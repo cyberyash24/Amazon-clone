@@ -1,5 +1,5 @@
 
-import {cart} from './cart.js';
+import {cart,cartQuantity} from './cart.js';
 function renderStars(Stars){
     let fullStars = Math.floor(Stars);
     let halfStar = Stars%1 >= 0.5 ? 1:0;
@@ -156,43 +156,22 @@ data.forEach((item) => {
     
 
 })
-
-document.querySelector(".js-data").innerHTML = dataHTML;
-    document.querySelectorAll(".js-add-to-cart").forEach((button)=>{
-    button.addEventListener('click', ()=>{
-        //added
-        const addedSpan = button.parentElement.querySelector(".added");
+function timeoutText(button){
+     const addedSpan = button.parentElement.querySelector(".added");
         addedSpan.innerHTML = 'Added to cart';
         //timeout
         setTimeout(()=>{
             addedSpan.innerHTML = "";
         },500);
-        const productName = button.dataset.productName;
-        const quantityInput = button.parentElement.querySelector('#ip').value;
-        const qty = parseInt(quantityInput,10) || 1;
-        let index =cart.findIndex(element=>element.productName === productName);
-        // push the qty in the elment cart
-       if(index !== -1){
-        cart[index].quantity += qty;
-       }
-        else{
-            cart.push({
-            productName: productName,
-            quantity: qty,
-        
-        })}
-     let cartQuantity = 0;
-        cart.forEach((item)=>{
-        cartQuantity += item.quantity
-        document.querySelector(".js-cart-quantity").innerHTML = cartQuantity;
+}
 
-        
-      })
-        console.log(cart);
-        console.log(cartQuantity);  
+
+document.querySelector(".js-data").innerHTML = dataHTML;
+    document.querySelectorAll(".js-add-to-cart").forEach((button)=>{
+    button.addEventListener('click', ()=>{
+        //added
+        timeoutText(button);
+        cartQuantity(button);
+
+    })
     });
-    
-})
-
-
-
