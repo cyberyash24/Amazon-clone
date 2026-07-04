@@ -145,8 +145,10 @@ data.forEach((item) => {
                     <option> 9</option>
 
                  </datalist>
-                 <button class="btnOne">
+                 <button class="btnOne js-add-to-cart" data-product-name="${item.name}">
+                
                     Add to Cart
+                    
                 </button>
                 
                 </div>`
@@ -155,3 +157,32 @@ data.forEach((item) => {
 })
 
 document.querySelector(".js-data").innerHTML = dataHTML;
+    document.querySelectorAll(".js-add-to-cart").forEach((button)=>{
+    button.addEventListener('click', ()=>{
+        const productName = button.dataset.productName;
+        
+        let index =cart.findIndex(element=>element.productName === productName)
+       if(index !== -1){
+        cart[index].quantity += 1;
+       }
+        else{
+            cart.push({
+            productName: productName,
+            quantity: 1,
+        
+        })}
+     let cartQuantity = 0;
+        cart.forEach((item)=>{
+        cartQuantity += item.quantity;
+        document.querySelector(".js-cart-quantity").innerHTML = cartQuantity;
+
+        
+      })
+        console.log(cart);
+        console.log(cartQuantity);  
+    });
+    
+})
+
+
+

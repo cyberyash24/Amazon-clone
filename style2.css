@@ -95,13 +95,26 @@ ion-icon{
 
  .btn-2 ion-icon{
     color:white;
-    font-size:40px;
+    font-size:55px;
+    
 
+}
+.btn-2  span{
+    
+    color:orange;
+    font-size:13px;
+    font-weight: bold;
+    font-family: Arial;
+    position: absolute;
+    top: 15.5px;
+    left:28px;
 }
  .btn-2{
     background-color: black;
     border: none;
     cursor: pointer;
+    display:inline-block;
+    position: relative;
     
 }
 
@@ -201,11 +214,7 @@ ion-icon{
 
 
 
- .btn-2 ion-icon{
-    color:white;
-    font-size:40px;
 
-}
  .btn-2{
     background-color: black;
     border: none;
