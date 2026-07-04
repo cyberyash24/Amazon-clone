@@ -1,5 +1,5 @@
 
-
+import {cart} from './cart.js';
 function renderStars(Stars){
     let fullStars = Math.floor(Stars);
     let halfStar = Stars%1 >= 0.5 ? 1:0;
@@ -132,7 +132,7 @@ data.forEach((item) => {
                     $ ${ (item.priceCents / 100).toFixed(2) }
                      
                 </span>
-                <input placeholder="Quantity" list="quantity">
+                <input placeholder="Quantity" list="quantity" id="ip">
                 <datalist id="quantity" list="quantities">
                     <option> 1</option>
                     <option> 2</option>
@@ -145,6 +145,7 @@ data.forEach((item) => {
                     <option> 9</option>
 
                  </datalist>
+                 <span class="added"> </span>
                  <button class="btnOne js-add-to-cart" data-product-name="${item.name}">
                 
                     Add to Cart
@@ -159,21 +160,30 @@ data.forEach((item) => {
 document.querySelector(".js-data").innerHTML = dataHTML;
     document.querySelectorAll(".js-add-to-cart").forEach((button)=>{
     button.addEventListener('click', ()=>{
+        //added
+        const addedSpan = button.parentElement.querySelector(".added");
+        addedSpan.innerHTML = 'Added to cart';
+        //timeout
+        setTimeout(()=>{
+            addedSpan.innerHTML = "";
+        },500);
         const productName = button.dataset.productName;
-        
-        let index =cart.findIndex(element=>element.productName === productName)
+        const quantityInput = button.parentElement.querySelector('#ip').value;
+        const qty = parseInt(quantityInput,10) || 1;
+        let index =cart.findIndex(element=>element.productName === productName);
+        // push the qty in the elment cart
        if(index !== -1){
-        cart[index].quantity += 1;
+        cart[index].quantity += qty;
        }
         else{
             cart.push({
             productName: productName,
-            quantity: 1,
+            quantity: qty,
         
         })}
      let cartQuantity = 0;
         cart.forEach((item)=>{
-        cartQuantity += item.quantity;
+        cartQuantity += item.quantity
         document.querySelector(".js-cart-quantity").innerHTML = cartQuantity;
 
         

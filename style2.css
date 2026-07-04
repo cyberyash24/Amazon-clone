@@ -445,3 +445,15 @@ padding-left:10px;
     
     border:0.2;
 }
+.added{
+    color:green;
+    display:block;
+    font-size:16px;
+    font-family:Arial;
+    align-items:center;
+    font-weight:bold;
+    
+    padding-top:5px;
+    min-height:18px;
+    transition:0.3em ease-out
+}

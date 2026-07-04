@@ -1,1 +1,1 @@
-cart = [];
+export let cart = [];
