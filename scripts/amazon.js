@@ -16,14 +16,15 @@ function renderStars(Stars){
     }
     return html;
 }
-const data = [{
+export const data = [{
    
     image:"icon1.jpg",
     name:"4-Pair Cotton Socks",
     rating : {
         stars :3.5,
         review :87},
-    priceCents : 1099
+    priceCents : 1099,
+    id:"p1"
 }, {
     image:"box2.webp",
     name:"Intermediate Basketball",
@@ -31,8 +32,8 @@ const data = [{
         stars:4.5,
         review:443,
     },
-    priceCents:2099
-
+    priceCents:2099,
+    id:"p2",
 },{
     image:"box3.webp",
     name:"4-pair of cotton t-shirts",
@@ -40,7 +41,8 @@ const data = [{
         stars:3,
         review:2200
     },
-    priceCents:975
+    priceCents:975,
+    id:"p3",
 },{
     image:"box4.webp",
     name:"2-slot toaster",
@@ -48,7 +50,8 @@ const data = [{
         stars:3,
         review:2200,
     },
-    priceCents:1899
+    priceCents:1899,
+    id:"p4",
 
 },{
     image:"img5.webp",
@@ -58,6 +61,7 @@ const data = [{
         review:300,
     },
     priceCents:1899,
+    id:"p5",
 },{
     image:"img6.webp",
     name:"Set of plates for dining",
@@ -65,14 +69,17 @@ const data = [{
      stars:4,
      review:1100,
     },
-    priceCents: 6500},
+    priceCents: 6500,
+    id:"p6",
+},
 {image:"img7.webp",
 name:"1 TB Portable Hard Drive",
 rating:{
     stars:4,
     review: 5000,
 },
-priceCents: 6000000
+priceCents: 6000000,
+id:"p7",
 },
 {
     image:"img8.webp",
@@ -81,7 +88,8 @@ priceCents: 6000000
         stars:5,
         review:2000
     },
-    priceCents: 5000
+    priceCents: 5000,
+    id:"p9",
 },{
     image:"img9.webp",
     name:"Hair Dryer",
@@ -90,6 +98,7 @@ priceCents: 6000000
         review:800
     },
     priceCents: 3000,
+    id:"p10",
 },{
     image:"img10.webp",
     name:"Wireless Mouse",
@@ -97,7 +106,8 @@ priceCents: 6000000
         stars:4,
         review:1300
     },
-    priceCents: 3500
+    priceCents: 3500,
+    id:"p11",
 },{
     image:"img11.webp",
     name:"Gaming Keyboard",
@@ -105,7 +115,8 @@ priceCents: 6000000
         stars:4.5,
         review:600
     },
-    priceCents: 5000
+    priceCents: 5000,
+    id:"p12",
 },{
     image:"img12.webp",
     name:"Computer Monitor",
@@ -113,8 +124,10 @@ priceCents: 6000000
         stars:4.5,
         review:800
     },
-    priceCents: 15000
+    priceCents: 15000,
+    id:"p13",
 }]
+
 let dataHTML = '';
 
 data.forEach((item) => {
@@ -146,9 +159,11 @@ data.forEach((item) => {
 
                  </datalist>
                  <span class="added"> </span>
-                 <button class="btnOne js-add-to-cart" data-product-name="${item.name}">
+                 <button class="btnOne js-add-to-cart" data-product-id="${item.id}">
+                
                 
                     Add to Cart
+
                     
                 </button>
                 
@@ -172,6 +187,8 @@ document.querySelector(".js-data").innerHTML = dataHTML;
         //added
         timeoutText(button);
         cartQuantity(button);
-
+      
     })
-    });
+});
+
+
