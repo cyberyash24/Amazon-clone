@@ -1,10 +1,14 @@
-export let cart = [{
+export let cart = JSON.parse(localStorage.getItem('cart')) ||
+[{
   productId : "p1",
   quantity:2,
 },{
   productId : "p2",
   quantity: 1,
 }];
+function addToStorage(){
+  localStorage.setItem('cart',JSON.stringify(cart));
+}
 export function cartQuantity(button){
             const productId = button.dataset.productId;
         const quantityInput = button.parentElement.querySelector('#ip').value;
@@ -14,13 +18,18 @@ export function cartQuantity(button){
          let index = cart.findIndex(element => element.productId === productId);
        if(index !== -1){
         cart[index].quantity += qty;
+        addToStorage()
        }
         else{
             cart.push({
             productId: productId,
             quantity: qty,
+            
         
-        })}
+        }
+      )
+      addToStorage();
+      }
      let cartQuantity = 0;
         cart.forEach((item)=>{
         cartQuantity += item.quantity;
@@ -42,5 +51,7 @@ export function RemoveItem(prodctId){
      newCart.push(cartItem);
     }
   })
-  cart = newCart;;
+  cart = newCart;
+  addToStorage()
+  
 }
