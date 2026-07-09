@@ -111,12 +111,15 @@
     gap:20px;
     
 }
-.content .box-1 .innerDetails2 .update{
+.box-1 .innerDetails2 .update{
     color: darkblue;
     font-size:16px;
     font-family:Arial;
     border:none;
     background-color:white;
+}
+.box-1 .innerDetails2 .update:hover{
+    color:orange;
 }
 .content .box-1 .innerDetails .deliveryDate{
     display: flex;

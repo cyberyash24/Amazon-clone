@@ -3,6 +3,7 @@
 // make it interactive
 import {data} from './amazon.js';
 import {cart} from './cart.js';
+import {RemoveItem} from './cart.js';
 let checkoutHTML = ``;
 cart.forEach((item) => {
     const productId = item.productId;
@@ -17,7 +18,7 @@ cart.forEach((item) => {
     `
     
             <div class="order-details">
-                <div class="box-1">
+                <div class="box-1 js-box-1-${item.productId}">
                     <span class="date"> Delivery Date: Tuesday, June 21 </span>
                     <div class ="innerDetails">
                         <img src="${matchingProduct.image}" class="icon">
@@ -27,7 +28,7 @@ cart.forEach((item) => {
                         
                         <span class="qty"> Quantity: ${item.quantity}
                              <button class="update"> Update</button>
-                             <button class="update"> Delete</button>
+                             <button class="update js-del" data-product-id=${item.productId} > Delete</button>
                         </span>
                         </div>
                         <div class="deliveryDate">
@@ -61,3 +62,12 @@ cart.forEach((item) => {
 });
 
 document.querySelector(".js-data").innerHTML = checkoutHTML;
+
+document.querySelectorAll(".js-del").forEach((link)=>{
+    link.addEventListener('click',()=>{
+        const productId = link.dataset.productId;
+        RemoveItem(productId);
+        let container = document.querySelector(`.js-box-1-${productId}`);
+        container.remove();
+    })
+})

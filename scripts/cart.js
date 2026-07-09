@@ -35,3 +35,12 @@ export function cartQuantity(button){
 
 
 }
+export function RemoveItem(prodctId){
+  let newCart = [];
+  cart.forEach((cartItem)=>{
+    if(cartItem.productId !== prodctId){
+     newCart.push(cartItem);
+    }
+  })
+  cart = newCart;;
+}
