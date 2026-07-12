@@ -1,11 +1,14 @@
-export let cart = JSON.parse(localStorage.getItem('cart')) ||
+export let cart = JSON.parse(localStorage.getItem('cart')) 
+if(!cart){
+  cart = 
 [{
   productId : "p1",
   quantity:2,
 },{
   productId : "p2",
   quantity: 1,
-}];
+}]; 
+};
 function addToStorage(){
   localStorage.setItem('cart',JSON.stringify(cart));
 }
@@ -28,18 +31,27 @@ export function cartQuantity(button){
         
         }
       )
+
       addToStorage();
       }
      let cartQuantity = 0;
+     
         cart.forEach((item)=>{
         cartQuantity += item.quantity;
         document.querySelector(".js-cart-quantity").innerHTML = cartQuantity;
 
         
+        
+        
+
+        
       })
+      
+     
         console.log(cart);
         console.log(cartQuantity);  
-
+        
+   
 
 
 
@@ -52,6 +64,20 @@ export function RemoveItem(prodctId){
     }
   })
   cart = newCart;
-  addToStorage()
+  addToStorage();
+  document.querySelector(".checkQty").innerHTML = `${qntityFn()} items`;
+
+    
+
+  
   
 }
+export function qntityFn(){
+  let total = 0;
+  cart.forEach((item)=>{
+    total += item.quantity;
+
+  })
+   return total;
+ 
+} 

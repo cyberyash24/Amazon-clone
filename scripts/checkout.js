@@ -1,11 +1,14 @@
 // save the data
 // generate some html for it
 // make it interactive
+import { cartQuantity } from './cart.js';
 import {data} from './amazon.js';
 import {cart} from './cart.js';
 import {RemoveItem} from './cart.js';
+import {qntityFn} from './cart.js';
 let checkoutHTML = ``;
 cart.forEach((item) => {
+    
     const productId = item.productId;
     let matchingProduct;
     data.forEach((element)=>{
@@ -26,8 +29,12 @@ cart.forEach((item) => {
                         <span class="title"> ${matchingProduct.name} </span>
                         <span class="price"> $${(matchingProduct.priceCents/100).toFixed(2)}</span>
                         
-                        <span class="qty"> Quantity: ${item.quantity}
-                             <button class="update"> Update</button>
+                        <span class="qty"> <span class="select${item.productId}"> Quantity: ${item.quantity} </span>
+                             <button class="update js-update${item.productId}"> Update</button>
+                             <span class="link${item.productId}" style="display:none">
+                             <input type="number" class="ip-qty">
+                             <button class="update js-save${item.productId}"> Save</button> 
+                             </span>
                              <button class="update js-del" data-product-id=${item.productId} > Delete</button>
                         </span>
                         </div>
@@ -58,7 +65,11 @@ cart.forEach((item) => {
                 </div>
                
             </div>
-    `
+    `;
+    
+
+
+
 });
 
 document.querySelector(".js-data").innerHTML = checkoutHTML;
@@ -71,3 +82,35 @@ document.querySelectorAll(".js-del").forEach((link)=>{
         container.remove();
     })
 })
+
+document.querySelector(".checkQty").innerHTML = `${qntityFn()} items`
+
+cart.forEach((item)=>{
+            const edit = document.querySelector(`.link${item.productId}`);
+
+
+ 
+   
+    document.querySelector(`.js-update${item.productId}`).addEventListener('click',()=>{
+        
+   edit.style.display ="inline";
+   
+    
+ 
+  
+})
+;
+const edit2 = document.querySelector(`.js-save${item.productId}`)
+  edit2.addEventListener('click',()=>{
+                 const newQty = document.querySelector(`.ip-qty`).value;
+
+        let update = document.querySelector(`.select${item.productId}`);
+   update.innerHTML = `Quantity: ${newQty}`;
+      edit.style.display ="none";
+      item.quantity = Number(newQty);
+      document.querySelector(".checkQty").innerHTML=`${qntityFn()} items`;
+   });
+
+});
+
+  

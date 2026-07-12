@@ -31,7 +31,7 @@
     font-size:60px;
     color:whitesmoke;
 }
-.navbar .text span{
+.navbar .text .checkQty{
     color:darkblue;
     font-size:30px;
     font-weight: bold;
@@ -216,3 +216,9 @@
     flex-direction: row;
     gap:30px;
 }
+.ip-qty{
+    width:30px;
+    font-family: Arial;
+    font-size:14px;
+}
+
