@@ -22,7 +22,7 @@ cart.forEach((item) => {
     
             <div class="order-details">
                 <div class="box-1 js-box-1-${item.productId}">
-                    <span class="date"> Delivery Date: Tuesday, June 21 </span>
+                    <span class="date js-mainDate${item.productId}"> Delivery Date: Tuesday, June 21 </span>
                     <div class ="innerDetails">
                         <img src="${matchingProduct.image}" class="icon">
                         <div class="innerDetails2">
@@ -41,23 +41,23 @@ cart.forEach((item) => {
                         <div class="deliveryDate">
                            <span class="del-option"> Choose a delivery option:</span>
                            <label class="radioBtns">
-                            <input type="radio" name="option${item.productId}"> 
+                            <input type="radio" name="option${item.productId}" checked> 
                             <div class="radio-text">
-                                <span class="one"> Tuesday, June 21</span>
+                                <span class="one js-normal${item.productId}"> Tuesday, June 21</span>
                                 <span class="two"> FREE shipping </span>
                             </div>
                            </label>
                            <label class="radioBtns">
-                            <input type="radio" name="option${item.productId}">
-                            <div class="radio-text">
-                                <span class="one"> Wednesday, June 15</span>
+                            <input type="radio" name="option${item.productId}" >
+                            <div class="radio-text"  >
+                                <span class="one js-fast${item.productId}"> Wednesday, June 15</span>
                                 <span class="two"> $4.99- Shipping</span>
                             </div>
                            </label>
                            <label class="radioBtns">
                             <input type="radio" name="option${item.productId}">
                             <div class="radio-text">
-                                <span class="one"> Monday, June 15</span>
+                                <span class="one js-express${item.productId}"> Monday, June 15</span>
                                 <span class="two"> $9.99- Shipping</span>
                             </div>
                            </label>
@@ -86,7 +86,40 @@ document.querySelectorAll(".js-del").forEach((link)=>{
 document.querySelector(".checkQty").innerHTML = `${qntityFn()} items`
 
 cart.forEach((item)=>{
-            const edit = document.querySelector(`.link${item.productId}`);
+            
+   
+
+    let regularDate = document.querySelector(`.js-normal${item.productId}`);
+    regularDate.innerHTML = `${date(7)}`;
+
+    let fastDate = document.querySelector(`.js-fast${item.productId}`);
+    fastDate.innerHTML = `${date(5)}`;
+
+    let expressDate = document.querySelector(`.js-express${item.productId}`);
+    expressDate.innerHTML = `${date(3)}`;
+
+     let mainDate = document.querySelector(`.js-mainDate${item.productId}`);
+    mainDate.innerHTML = `Delivery Date: ${regularDate.innerHTML}`;
+    document.querySelectorAll(`input[name=option${item.productId}]`).forEach((radio,index)=>{
+        radio.addEventListener('change',()=>{
+            if(radio.checked){
+                if(index===0){
+                    mainDate.innerHTML = `Delivery Date: ${regularDate.innerHTML}`;
+                }
+                else if(index===1){
+                   
+                   mainDate.innerHTML = `Delivery Date: ${fastDate.innerHTML}`;
+                }
+                else{
+                    mainDate.innerHTML = `Delivery Date: ${expressDate.innerHTML}`;
+                }
+            }
+        })
+    })
+
+
+
+    const edit = document.querySelector(`.link${item.productId}`);
 
 
  
@@ -113,4 +146,16 @@ const edit2 = document.querySelector(`.js-save${item.productId}`)
 
 });
 
-  
+function date(offsetDays){
+     const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+     const months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    const  today = new Date();
+    today.setDate(today.getDate()+offsetDays);
+    const day = today.getDay();
+    const todayDate = today.getDate();
+    const month = today.getMonth();
+    return `${days[day]}, ${months[month]} ${todayDate}`
+}
+
+
+document.querySelector(".placeOrderQty").innerHTML = `${qntityFn()}`;
