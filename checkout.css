@@ -211,6 +211,10 @@
 
     
 }
+.placeOrder:active{
+    transform: scale(0.99);
+    transition: transform 0.2s
+}
 .order-summary{
     display: flex;
     flex-direction: row;
@@ -221,4 +225,5 @@
     font-family: Arial;
     font-size:14px;
 }
+
 

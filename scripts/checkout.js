@@ -6,6 +6,7 @@ import {data} from './amazon.js';
 import {cart} from './cart.js';
 import {RemoveItem} from './cart.js';
 import {qntityFn} from './cart.js';
+import { totalPriceIn,shippingPrice,updateTotal} from './orderSummary.js';
 let checkoutHTML = ``;
 cart.forEach((item) => {
     
@@ -32,7 +33,7 @@ cart.forEach((item) => {
                         <span class="qty"> <span class="select${item.productId}"> Quantity: ${item.quantity} </span>
                              <button class="update js-update${item.productId}"> Update</button>
                              <span class="link${item.productId}" style="display:none">
-                             <input type="number" class="ip-qty">
+                             <input type="number" class="ip-qty" min="1">
                              <button class="update js-save${item.productId}"> Save</button> 
                              </span>
                              <button class="update js-del" data-product-id=${item.productId} > Delete</button>
@@ -41,24 +42,24 @@ cart.forEach((item) => {
                         <div class="deliveryDate">
                            <span class="del-option"> Choose a delivery option:</span>
                            <label class="radioBtns">
-                            <input type="radio" name="option${item.productId}" checked> 
+                            <input type="radio" name="option${item.productId}" checked data-price = "0"> 
                             <div class="radio-text">
                                 <span class="one js-normal${item.productId}"> Tuesday, June 21</span>
-                                <span class="two"> FREE shipping </span>
+                                <span class="two" > FREE shipping </span>
                             </div>
                            </label>
                            <label class="radioBtns">
-                            <input type="radio" name="option${item.productId}" >
+                            <input type="radio" name="option${item.productId}"  data-price = "4.99">
                             <div class="radio-text"  >
                                 <span class="one js-fast${item.productId}"> Wednesday, June 15</span>
-                                <span class="two"> $4.99- Shipping</span>
+                                <span class="two"  > $4.99- Shipping</span>
                             </div>
                            </label>
                            <label class="radioBtns">
-                            <input type="radio" name="option${item.productId}">
+                            <input type="radio" name="option${item.productId}" data-price = "9.99">
                             <div class="radio-text">
                                 <span class="one js-express${item.productId}"> Monday, June 15</span>
-                                <span class="two"> $9.99- Shipping</span>
+                                <span class="two"  > $9.99- Shipping</span>
                             </div>
                            </label>
                         </div>
@@ -70,16 +71,31 @@ cart.forEach((item) => {
 
 
 
+
 });
 
 document.querySelector(".js-data").innerHTML = checkoutHTML;
-
+totalPriceIn();
+shippingPrice();
+updateTotal();
 document.querySelectorAll(".js-del").forEach((link)=>{
     link.addEventListener('click',()=>{
         const productId = link.dataset.productId;
         RemoveItem(productId);
         let container = document.querySelector(`.js-box-1-${productId}`);
         container.remove();
+        totalPriceIn();
+        shippingPrice();
+        updateTotal();
+        
+         let total = 0;
+    cart.forEach((itm) => {
+      let selected = document.querySelector(`input[name=option${itm.productId}]:checked`);
+      if (selected) {
+        total += parseFloat(selected.dataset.price || "0");
+      }
+    });
+    document.querySelector(".ship").innerHTML = `$${total.toFixed(2)}`;
     })
 })
 
@@ -105,13 +121,21 @@ cart.forEach((item)=>{
             if(radio.checked){
                 if(index===0){
                     mainDate.innerHTML = `Delivery Date: ${regularDate.innerHTML}`;
+                    shippingPrice();
+                    updateTotal();
+                   
+                    
                 }
                 else if(index===1){
                    
                    mainDate.innerHTML = `Delivery Date: ${fastDate.innerHTML}`;
+                   shippingPrice();
+                   updateTotal();
                 }
                 else{
                     mainDate.innerHTML = `Delivery Date: ${expressDate.innerHTML}`;
+                    shippingPrice();
+                    updateTotal();
                 }
             }
         })
@@ -121,12 +145,12 @@ cart.forEach((item)=>{
 
     const edit = document.querySelector(`.link${item.productId}`);
 
-
- 
    
     document.querySelector(`.js-update${item.productId}`).addEventListener('click',()=>{
         
    edit.style.display ="inline";
+   updateTotal();
+
    
     
  
@@ -142,6 +166,9 @@ const edit2 = document.querySelector(`.js-save${item.productId}`)
       edit.style.display ="none";
       item.quantity = Number(newQty);
       document.querySelector(".checkQty").innerHTML=`${qntityFn()} items`;
+      totalPriceIn();
+      shippingPrice();
+      updateTotal();
    });
 
 });
@@ -157,5 +184,3 @@ function date(offsetDays){
     return `${days[day]}, ${months[month]} ${todayDate}`
 }
 
-
-document.querySelector(".placeOrderQty").innerHTML = `${qntityFn()}`;
