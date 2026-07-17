@@ -49,7 +49,7 @@ cart.forEach((item)=>{
     totalPrice += itemPrice * item.quantity;
 
    }
-   document.querySelector(".js-beforeTax").innerHTML =`$${Math.round((totalPrice/100).toFixed(2))}`;
+   document.querySelector(".js-beforeTax").innerHTML =`$${(totalPrice/100).toFixed(2)}`;
    document.querySelector(".placeOrderQty").innerHTML = `(${qntityFn()}):`;
    
    

@@ -28,7 +28,7 @@ cart.forEach((item) => {
                         <img src="${matchingProduct.image}" class="icon">
                         <div class="innerDetails2">
                         <span class="title"> ${matchingProduct.name} </span>
-                        <span class="price"> $${Math.round((matchingProduct.priceCents/100).toFixed(2))}</span>
+                        <span class="price"> $${(matchingProduct.priceCents/100).toFixed(2)}</span>
                         
                         <span class="qty"> <span class="select${item.productId}"> Quantity: ${item.quantity} </span>
                              <button class="update js-update${item.productId}"> Update</button>
