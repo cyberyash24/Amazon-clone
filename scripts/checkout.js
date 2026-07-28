@@ -7,6 +7,8 @@ import {cart} from './cart.js';
 import {RemoveItem} from './cart.js';
 import {qntityFn} from './cart.js';
 import { totalPriceIn,shippingPrice,updateTotal} from './orderSummary.js';
+import './backendPractice.js'
+
 let checkoutHTML = ``;
 cart.forEach((item) => {
     
