@@ -1,4 +1,3 @@
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1f59610e-4804-4ecd-9f88-62641ed23743" />Amazon Clone
 A responsive Amazon-inspired e-commerce frontend built with HTML, CSS, and JavaScript. The project recreates core Amazon functionality including product browsing, shopping cart management, and checkout interactions using vanilla JavaScript.
 
 🔗 Live Demo
