@@ -1,0 +1,66 @@
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1f59610e-4804-4ecd-9f88-62641ed23743" />Amazon Clone
+A responsive Amazon-inspired e-commerce frontend built with HTML, CSS, and JavaScript. The project recreates core Amazon functionality including product browsing, shopping cart management, and checkout interactions using vanilla JavaScript.
+
+🔗 Live Demo
+https://cyberyash24.github.io/Amazon-clone/
+
+📸 Application Preview
+
+Home Page
+
+<img width="1916" height="1077" alt="Screenshot 2026-12-04 001003" src="https://github.com/user-attachments/assets/4204ccb9-5745-44c9-b657-3e8a6d5b4bd8" />
+
+
+
+Checkout Page
+
+<img width="1917" height="1077" alt="Screenshot 2026-12-04 001226" src="https://github.com/user-attachments/assets/8552be45-a08d-45cf-a0fd-da8aeca433bf" />
+
+
+✨ Features
+-Amazon-style homepage UI
+-Dynamic product rendering
+-Add-to-cart functionality
+-Cart quantity tracking
+-Checkout page
+-Object-Oriented Programming implementation
+-Modular JavaScript architecture
+-Responsive design
+-Local storage persistence
+
+
+🧠 Concepts Practiced
+-DOM Manipulation
+-Event Delegation
+-JavaScript Modules (ES6)
+-Object-Oriented Programming
+-Local Storage
+-Responsive Web Design
+-Array Methods
+-Dynamic HTML Rendering 
+
+
+📂 Project Structure
+Amazon-clone/
+│
+├── index.html
+│
+└── scripts/
+    ├── amazon.js
+    ├── cart.js
+    ├── checkout.js
+    ├── cart-oop.js
+    ├── backendPractice.js
+    │
+    ├── checkout.html
+    ├── checkout.css
+    │
+    ├── amazon.png
+    ├── icon1.jpg
+    ├── box2.webp
+    ├── box3.webp
+    ├── box4.webp
+    ├── img10.webp
+    ├── img11.webp
+    ├── img12.webp
+    └── other project assets
