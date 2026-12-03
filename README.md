@@ -1,11 +1,29 @@
 A responsive Amazon-inspired e-commerce frontend built with HTML, CSS, and JavaScript. The project recreates core Amazon functionality including product browsing, shopping cart management, and checkout interactions using vanilla JavaScript.
 
+🛒 Amazon Clone
 🔗 Live Demo
+📸 Application Preview
+✨ Features
+🧠 Concepts Practiced
+📂 Project Structure
+🚀 Getting Started
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+🔗 Live Demo
+
+
 https://cyberyash24.github.io/Amazon-clone/
 
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 📸 Application Preview
 
 Home Page
+
+
 
 <img width="1916" height="1077" alt="Screenshot 2026-12-04 001003" src="https://github.com/user-attachments/assets/4204ccb9-5745-44c9-b657-3e8a6d5b4bd8" />
 
@@ -13,7 +31,11 @@ Home Page
 
 Checkout Page
 
+
+
 <img width="1917" height="1077" alt="Screenshot 2026-12-04 001226" src="https://github.com/user-attachments/assets/8552be45-a08d-45cf-a0fd-da8aeca433bf" />
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 ✨ Features
@@ -37,6 +59,12 @@ Checkout Page
 -Responsive Web Design
 -Array Methods
 -Dynamic HTML Rendering 
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 📂 Project Structure
