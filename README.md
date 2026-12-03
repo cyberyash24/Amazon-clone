@@ -23,6 +23,7 @@ https://cyberyash24.github.io/Amazon-clone/
 
 
 
+
 <img width="1917" height="1077" alt="Screenshot 2026-12-04 001848" src="https://github.com/user-attachments/assets/99137a04-e8f8-4ce3-a4ea-04360e64c261" />
 
 
