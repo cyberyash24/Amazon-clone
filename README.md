@@ -4,6 +4,16 @@ A responsive Amazon-inspired e-commerce frontend built with HTML, CSS, and JavaS
 
 🔗 Live Demo
 
+📸 Application Preview
+
+✨ Features
+
+🧠 Concepts Practiced
+
+📂 Project Structure
+
+🚀 Getting Started
+
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
