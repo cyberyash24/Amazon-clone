@@ -21,15 +21,15 @@ https://cyberyash24.github.io/Amazon-clone/
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 📸 Application Preview
 
-Home Page
+🛍️ Home Page
 
 
 
-<img width="1916" height="1077" alt="Screenshot 2026-12-04 001003" src="https://github.com/user-attachments/assets/4204ccb9-5745-44c9-b657-3e8a6d5b4bd8" />
+<img width="1917" height="1077" alt="Screenshot 2026-12-04 001848" src="https://github.com/user-attachments/assets/99137a04-e8f8-4ce3-a4ea-04360e64c261" />
 
 
 
-Checkout Page
+🛒 Checkout Page
 
 
 
