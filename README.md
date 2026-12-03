@@ -99,27 +99,23 @@ https://cyberyash24.github.io/Amazon-clone/
 
 📂 Project Structure
 
-Amazon-clone/
-│
 
-├── index.html
-│
-
-└── scripts/
-	
-	├── amazon.js
-    ├── cart.js
-	├── checkout.js
-	├── cart-oop.js
-	├── backendPractice.js
-    ├── checkout.html
-    ├── checkout.css
-    ├── amazon.png
-    ├── icon1.jpg
-    ├── box2.webp
-    ├── box3.webp
-    ├── box4.webp
-    ├── img10.webp
-    ├── img11.webp
-    ├── img12.webp
-    └── other project assets
+	|Amazon-clone/
+	├── index.html
+	├── scripts/
+	    ├── amazon.js
+        ├── cart.js
+	    ├── checkout.js
+	    ├── backendPractice.js
+	    ├── cart-oop.js
+        ├── checkout.html
+        ├── checkout.css
+        ├── amazon.png
+        ├── icon1.jpg
+        ├── box2.webp
+        ├── box3.webp
+        ├── box4.webp
+        ├── img10.webp
+        ├── img11.webp
+        ├── img12.webp
+        └── other project assets
