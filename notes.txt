@@ -1,7 +1,0 @@
-for javascript there are three main processes 
-
-1-  save the data
-
-2- generate some html
-
-3- make it interactive

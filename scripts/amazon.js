@@ -16,6 +16,7 @@ function renderStars(Stars){
     }
     return html;
 }
+
 export const data = [{
    
     image:"icon1.jpg",
@@ -126,7 +127,7 @@ id:"p7",
     },
     priceCents: 15000,
     id:"p13",
-}]
+}];
 
 let dataHTML = '';
 

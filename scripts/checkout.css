@@ -1,0 +1,229 @@
+.main{
+    display:flex;
+    flex-direction: column;
+}
+.main .navbar{
+    height:100px;
+    width:100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: gray;
+    gap:30px;
+    align-items: center;
+
+}
+.navbar .logo{
+    height:85px;
+    width: 140px;
+    padding-left:30px;
+    padding-top:5px;
+
+}
+.navbar .text{
+    color:white;
+    font-size:30px;
+    font-weight: bold;
+    font-family:Arial;
+}
+.navbar ion-icon{
+    padding-right:20px;
+    font-size:60px;
+    color:whitesmoke;
+}
+.navbar .text .checkQty{
+    color:darkblue;
+    font-size:30px;
+    font-weight: bold;
+    font-family: Arial;
+}
+.content{
+    margin-top:80px;
+
+}
+.orderReview{
+    
+    font-family: Arial;
+    font-size:25px;
+    font-weight: bold;
+    padding-left:20px;
+    width:fit-content;
+    
+}
+.placeContainer{
+    margin-top:20px;
+    display: flex;
+    gap:10px;
+    flex-direction: column;
+}
+.content .order-details{
+    display: flex;
+    flex-direction:column;
+    
+}
+.box-1{
+    height:fit-content;
+    width:46vw;
+    border:1px solid gray;
+    margin-top:36px;
+    margin-left:20px;
+    padding:20px;
+}
+.content .box-1 .date{
+    font-size:20px;
+    font-family:Arial;
+    color:green;   
+    font-weight: bold; 
+    
+}
+.content .innerDetails{
+    display:flex;
+    flex-direction:row;
+    margin-top:30px;
+    
+}
+.content .innerDetails .icon{
+    height:200px;
+    width:190px;
+    
+}
+.content .innerDetails2{
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+    padding-left:20px;
+
+}
+.content .box-1 .innerDetails2 .price{
+    color:brown;
+    font-size:20px;
+    font-family: Arial;
+    font-weight:bold;
+}
+.content .box-1 .title{
+    font-size:20px;
+    font-family: Arial;
+    font-weight: bold;
+}
+.content .box-1  .innerDetails2 .qty{
+    font-size:19px;
+    font-family:Arial;
+    gap:20px;
+    
+}
+.box-1 .innerDetails2 .update{
+    color: darkblue;
+    font-size:16px;
+    font-family:Arial;
+    border:none;
+    background-color:white;
+}
+.box-1 .innerDetails2 .update:hover{
+    color:orange;
+}
+.content .box-1 .innerDetails .deliveryDate{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+
+}
+.content .deliveryDate .del-option{
+    font-weight:bold;
+    font-size:19px;
+    font-family: Arial;
+}
+.radioBtns{
+    display: flex;
+    align-items: flex-start;
+}
+.content .radio-text{
+    display:flex;
+    flex-direction:column;
+}
+.content .radio-text .two{
+    color:gray;
+    font-size: 16px;
+    font-family:arial;
+}
+
+.content .box-1 .deliveryDate .radio-text .one{
+    font-size:19px;
+    color:green;
+    font-family: Arial;
+    font-weight:bold;
+}
+.box-2{
+    height: fit-content;
+    width:44vw;
+    border:1px solid gray;
+    margin-top:200px;
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+ .box-2 .summ{
+    font-size:20px;
+    font-weight: bold;
+    font-family: Arial;
+
+
+}
+ .parent-box-2{
+    display: flex;
+    flex-direction: column;
+
+}
+ .box-2 .box-2-data{
+    font-family: Arial;
+    font-size:17px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top:16px;
+}
+.box-2 span{
+    font-size:20px;
+    font-family: Arial;
+
+}
+.box-2-finalTotal{
+    font-family: Arial;
+    font-size:22px;
+    display: flex;
+    flex-direction: row;
+    padding-top:20px;
+    justify-content: space-between;
+}
+.box-2-finalTotal .totalText{
+    color:brown;
+    font-size:22px;
+    font-weight: bold;
+}
+.placeOrder{
+    width:44vw;
+    margin-top:23px;
+    height:60px;
+    background-color:orange;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+
+    
+}
+.placeOrder:active{
+    transform: scale(0.99);
+    transition: transform 0.2s
+}
+.order-summary{
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+}
+.ip-qty{
+    width:30px;
+    font-family: Arial;
+    font-size:14px;
+}
+
+
