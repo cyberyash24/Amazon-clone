@@ -115,7 +115,7 @@ addItem(id,qty){
    }
    this.addToStorage();
    
-}
+},
  cartQuantity(button){
         const productId = button.dataset.productId;
         const quantityInput = button.parentElement.querySelector('#ip').value;
