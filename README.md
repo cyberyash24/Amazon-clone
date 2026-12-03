@@ -1,11 +1,17 @@
 A responsive Amazon-inspired e-commerce frontend built with HTML, CSS, and JavaScript. The project recreates core Amazon functionality including product browsing, shopping cart management, and checkout interactions using vanilla JavaScript.
 
 🛒 Amazon Clone
+
 🔗 Live Demo
+
 📸 Application Preview
+
 ✨ Features
+
 🧠 Concepts Practiced
+
 📂 Project Structure
+
 🚀 Getting Started
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -29,6 +35,12 @@ https://cyberyash24.github.io/Amazon-clone/
 
 
 
+
+
+
+
+
+
 🛒 Checkout Page
 
 
@@ -40,48 +52,68 @@ https://cyberyash24.github.io/Amazon-clone/
 
 ✨ Features
 -Amazon-style homepage UI
+
 -Dynamic product rendering
+
 -Add-to-cart functionality
+
 -Cart quantity tracking
+
 -Checkout page
+
 -Object-Oriented Programming implementation
+
 -Modular JavaScript architecture
+
 -Responsive design
+
 -Local storage persistence
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 🧠 Concepts Practiced
+
 -DOM Manipulation
+
 -Event Delegation
+
 -JavaScript Modules (ES6)
+
 -Object-Oriented Programming
+
 -Local Storage
+
 -Responsive Web Design
+
 -Array Methods
+
 -Dynamic HTML Rendering 
 
 
 
 
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 📂 Project Structure
+
 Amazon-clone/
 │
+
 ├── index.html
 │
+
 └── scripts/
-    ├── amazon.js
+	
+	├── amazon.js
     ├── cart.js
-    ├── checkout.js
-    ├── cart-oop.js
-    ├── backendPractice.js
-    │
+	├── checkout.js
+	├── cart-oop.js
+	├── backendPractice.js
     ├── checkout.html
     ├── checkout.css
-    │
     ├── amazon.png
     ├── icon1.jpg
     ├── box2.webp
